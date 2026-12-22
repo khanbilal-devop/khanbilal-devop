@@ -2,8 +2,6 @@
 
 Founding engineer → AI grad student @ Northeastern. Fintech, applied ML, LLM apps, RAG, NLP, AI agents. Spring WebFlux, React, Flutter, PyTorch.
 
-Now pursuing an **M.S. in Artificial Intelligence at Northeastern University** (Boston), learning ML fundamentals from first principles.
-
 📍 Boston, MA · 🎓 Jan 2026 – Dec 2027 / Apr 2028
 
 ---

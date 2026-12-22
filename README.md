@@ -5,7 +5,6 @@
 Now pursuing an **M.S. in Artificial Intelligence at Northeastern University** (Boston), learning ML fundamentals from first principles.
 
 📍 Boston, MA · 🎓 Jan 2026 – Dec 2027 / Apr 2028
-**Available for Spring and Summer 2027 internships and co-ops**
 
 ---
 

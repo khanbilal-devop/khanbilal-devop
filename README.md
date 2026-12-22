@@ -1,6 +1,6 @@
 # Ahmed Khan
 
-**Full-stack engineer moving into AI engineering.** 3+ years taking fintech products from zero to production — React and Flutter front ends, reactive Java/Spring WebFlux services, AWS infrastructure, and the RAG and sentiment layers on top. Work shipped to live users on the web, the App Store, and Google Play.
+Founding engineer → AI grad student @ Northeastern. Fintech, applied ML, LLM apps, RAG, NLP, AI agents. Spring WebFlux, React, Flutter, PyTorch.
 
 Now pursuing an **M.S. in Artificial Intelligence at Northeastern University** (Boston), learning ML fundamentals from first principles.
 

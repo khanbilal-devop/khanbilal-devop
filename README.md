@@ -15,6 +15,7 @@ Founding engineer → AI grad student @ Northeastern. Fintech, applied ML, LLM a
 | **[Churn Leakage Audit](https://github.com/khanbilal-devop/churn-leakage-audit)** | A churn model scored a perfect AUC of 1.0, which was a red flag. Traced it to two post-outcome columns and 390 duplicated customers, fixed each one, and measured an honest AUC of 0.76 across four models, with cost-based thresholds and subgroup checks. `Python` `scikit-learn` `Pandas` `pytest` |
 | **[Machine Learning Algorithms](https://github.com/khanbilal-devop/Machine-Learning-Algorithms)** | Stock-price prediction on MSE loss derived by hand — feature engineering, multicollinearity diagnostics, model evaluation. `NumPy` `Pandas` |
 | **[Mathematical Foundations for ML](https://github.com/khanbilal-devop/phase-1-foundations)** | Linear algebra, calculus, optimization, probability and statistics implemented from the ground up. `Python` `NumPy` |
+| **[Clusters Without Labels](https://github.com/khanbilal-devop/clusters-without-labels)** | Clustered 563 TV shows by which of 9,985 viewers watch them, then tested whether the clusters are real with no labels: stability under resampling, t-SNE/PCA checks against the original space, and title agreement against shuffled baselines (NMI 0.552 vs 0.114). `Python` `scikit-learn` `NumPy` `pytest` |
 
 ### Shipped to production
 
